@@ -1,0 +1,27 @@
+{
+  "name": "cloudflare-expense-tracker",
+  "version": "1.0.0",
+  "description": "Full-stack expense tracker on Cloudflare",
+  "private": true,
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd api && npm install && cd ../web && npm install",
+    "dev:api": "cd api && npm run dev",
+    "dev:web": "cd web && npm run dev",
+    "build:api": "cd api && npm run build",
+    "build:web": "cd web && npm run build",
+    "deploy:api": "cd api && npm run deploy",
+    "deploy": "npm run build:api && npm run build:web"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "d1",
+    "expense-tracker"
+  ],
+  "author": "",
+  "license": "MIT"
+}

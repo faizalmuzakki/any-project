@@ -1,0 +1,23 @@
+{
+  "name": "expense-tracker-api",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker API for expense tracker",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "drizzle-orm": "^0.33.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241022.0",
+    "@types/node": "^20.10.0",
+    "drizzle-kit": "^0.24.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^3.78.0"
+  }
+}
